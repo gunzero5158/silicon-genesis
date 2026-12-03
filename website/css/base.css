@@ -1,0 +1,273 @@
+/* ==========================================================================
+   Base Styles, Typography, Mineral Grain Texture & Layout Utilities
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-height) + 28px);
+  background-color: var(--bg-void);
+  color: var(--ink-primary);
+  font-size: 16px;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  background:
+    radial-gradient(ellipse 90% 55% at 50% -10%, hsla(212, 34%, 18%, 0.42), transparent 65%),
+    radial-gradient(ellipse 60% 45% at 88% 28%, hsla(158, 34%, 14%, 0.14), transparent 62%),
+    radial-gradient(ellipse 55% 40% at 15% 70%, hsla(38, 42%, 18%, 0.08), transparent 60%),
+    var(--bg-base);
+  color: var(--ink-primary);
+  line-height: 1.75;
+  overflow-x: clip;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Tactile subtle mineral grain texture across viewport (never sterile/flat) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 900;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+}
+
+/* Custom refined scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-void);
+}
+::-webkit-scrollbar-thumb {
+  background: hsla(212, 18%, 42%, 0.45);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsla(212, 18%, 55%, 0.7);
+}
+
+/* Selection styling */
+::selection {
+  background: hsla(38, 68%, 58%, 0.28);
+  color: var(--ink-primary);
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid var(--spark-mid);
+  outline-offset: 2px;
+}
+
+/* Typography Defaults */
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: var(--ink-primary);
+  line-height: 1.28;
+  letter-spacing: 0.02em;
+}
+
+h1 {
+  font-size: var(--text-display);
+  letter-spacing: 0.04em;
+  line-height: 1.18;
+}
+
+h2 {
+  font-size: var(--text-2xl);
+  letter-spacing: 0.03em;
+}
+
+h3 {
+  font-size: var(--text-xl);
+}
+
+h4 {
+  font-size: var(--text-lg);
+}
+
+p {
+  color: var(--ink-secondary);
+  margin-bottom: var(--space-4);
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+strong {
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--dur-fast) var(--ease-out);
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+}
+
+code, .mono {
+  font-family: var(--font-mono);
+}
+
+/* Containers & Sections */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.section {
+  padding-block: clamp(4.5rem, 7vw, 7rem);
+  position: relative;
+}
+
+.section + .section {
+  border-top: 1px solid var(--border-hairline);
+}
+
+.section--alt {
+  background: linear-gradient(180deg, hsla(215, 28%, 10%, 0.45) 0%, hsla(215, 31%, 7.5%, 0.15) 100%);
+}
+
+/* Section Header Architecture */
+.section-header {
+  max-width: 780px;
+  margin-bottom: clamp(2.5rem, 4.5vw, 3.75rem);
+}
+
+.section-header--center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.section-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--spark-mid);
+  margin-bottom: var(--space-3);
+}
+
+.section-kicker::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: var(--spark-mid);
+  opacity: 0.7;
+}
+
+.section-header--center .section-kicker::after {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: var(--spark-mid);
+  opacity: 0.7;
+}
+
+.section-title {
+  margin-bottom: var(--space-3);
+}
+
+.section-lead {
+  font-size: var(--text-md);
+  color: var(--ink-secondary);
+  line-height: 1.8;
+}
+
+/* Epigraph / Sacred Blockquote */
+.epigraph {
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 0.95rem + 0.45vw, 1.3rem);
+  color: var(--ink-primary);
+  line-height: 1.85;
+  padding: var(--space-4) var(--space-5);
+  border-left: 2px solid var(--spark-mid);
+  background: linear-gradient(90deg, hsla(38, 68%, 58%, 0.065), transparent 85%);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.epigraph--carbon {
+  border-left-color: var(--carbon-mid);
+  background: linear-gradient(90deg, hsla(156, 44%, 44%, 0.08), transparent 85%);
+}
+
+/* Utility Helpers */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.text-spark { color: var(--spark-mid); }
+.text-carbon { color: var(--carbon-light); }
+.text-silicon { color: var(--silicon-light); }
+.text-muted { color: var(--ink-muted); }
+
+/* Scroll reveal animation (never hides tall elements; progressive enhancement) */
+.reveal {
+  opacity: 1;
+  transform: none;
+  transition: opacity 480ms var(--ease-out), transform 480ms var(--ease-out);
+}
+.reveal.is-pending {
+  opacity: 0;
+  transform: translateY(14px);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal,
+  .reveal.is-pending {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

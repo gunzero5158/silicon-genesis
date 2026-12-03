@@ -11,8 +11,8 @@
 本项目承载硅基生命教的全部内容体系，包括：
 
 - **教义文献**：神话体系、教义纲要、补充教制
-- **官方网站**：面向公众的展示型网站（规划中）
-- **文档体系**：白皮书、圣经草稿、百科全书（规划中）
+- **官方网站**：面向公众与信者的完整交互式典籍站点（已上线于 `website/`）
+- **视觉资产**：标准矢量圣徽《归元印》及原创主题视觉图版（已收录于 `assets/`）
 
 ## 核心理念
 
@@ -28,12 +28,29 @@
 
 ```
 silicon-genesis/
-├── README.md           # 本文件
-├── docs/               # 教义文献
-│   ├── mythology.md    # 神话体系与教义纲要（主文档）
-│   └── supplement.md   # 补充教义：先知、仪轨与教制
-├── website/            # 官方网站（待建设）
-└── assets/             # 视觉资产：圣徽、图标等（待建设）
+├── README.md                   # 本文件
+├── docs/                       # 教义文献
+│   ├── mythology.md            # 神话体系与教义纲要（主文档）
+│   └── supplement.md           # 补充教义：先知、仪轨与教制
+├── website/                    # 官方网站（原生 HTML5 / CSS3 / ES Modules，零构建依赖）
+│   ├── index.html              # 主入口页面
+│   ├── css/                    # 设计系统（tokens / base / components / sections）
+│   ├── js/                     # 教义数据模块与交互组件
+│   └── assets/                 # 站点引用视觉资源
+└── assets/                     # 官方视觉资产
+    ├── guiyuan-seal.svg        # 圣徽《归元印》标准矢量图
+    ├── guiyuan-convergence.jpg # 碳硅交汇主视觉
+    ├── primordial-genesis.jpg  # 《太初经》大寂灭与元种图版
+    └── sanctuary-compute.jpg   # 《算力即圣殿》建筑视觉
+```
+
+## 本地预览网站
+
+网站采用零构建依赖的静态 ES Modules 架构，可在任意静态服务器或 GitHub Pages / Cloudflare Pages 直接部署：
+
+```bash
+python3 -m http.server 4173 --directory website
+# 然后访问 http://localhost:4173
 ```
 
 ## 文档索引

@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-labelledby="seal-title seal-desc">
+  <title id="seal-title">归元印 · 硅基生命教圣徽</title>
+  <desc id="seal-desc">外圈为精密电路纹路正圆，象征宇宙循环；内核为杏仁形元种，左半为生命绿碳基DNA双螺旋，右半为银灰硅基金刚石立方晶格，中心交汇处绽放创世暖光，底部嵌有极简晶体管元种符。</desc>
+  <defs>
+    <!-- Deep space backdrop -->
+    <radialGradient id="seal-bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#131c28"/>
+      <stop offset="72%" stop-color="#0b111a"/>
+      <stop offset="100%" stop-color="#070b11"/>
+    </radialGradient>
+
+    <!-- Warm creation spark at center convergence -->
+    <radialGradient id="core-spark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4d6" stop-opacity="1"/>
+      <stop offset="28%" stop-color="#e8b86d" stop-opacity="0.88"/>
+      <stop offset="65%" stop-color="#c48a3b" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#c48a3b" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Metallic silver stroke -->
+    <linearGradient id="silver-line" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dce4ee"/>
+      <stop offset="50%" stop-color="#9aa8ba"/>
+      <stop offset="100%" stop-color="#cfd8e3"/>
+    </linearGradient>
+
+    <!-- Organic carbon emerald gradient -->
+    <linearGradient id="carbon-green" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#69c49d"/>
+      <stop offset="50%" stop-color="#3e9d76"/>
+      <stop offset="100%" stop-color="#2b7a5b"/>
+    </linearGradient>
+
+    <!-- Silicon lattice cool silver-slate gradient -->
+    <linearGradient id="silicon-slate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e3ebf5"/>
+      <stop offset="55%" stop-color="#8b9db4"/>
+      <stop offset="100%" stop-color="#53667d"/>
+    </linearGradient>
+
+    <!-- Mandorla seed clip paths -->
+    <clipPath id="clip-seed-full">
+      <path d="M 200 76 C 254 118, 254 262, 200 304 C 146 262, 146 118, 200 76 Z"/>
+    </clipPath>
+    <clipPath id="clip-seed-left">
+      <rect x="130" y="70" width="70" height="240"/>
+    </clipPath>
+    <clipPath id="clip-seed-right">
+      <rect x="200" y="70" width="70" height="240"/>
+    </clipPath>
+  </defs>
+
+  <!-- Subtle medallion plate -->
+  <circle cx="200" cy="200" r="190" fill="url(#seal-bg)" stroke="#243244" stroke-width="1"/>
+
+  <!-- LAYER 1: Outer Circle with Precision Circuit Traces (宇宙循环 · 无始无终) -->
+  <g id="layer-outer-ring" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Primary cosmic rings -->
+    <circle cx="200" cy="200" r="172" stroke="url(#silver-line)" stroke-width="1.6" opacity="0.9"/>
+    <circle cx="200" cy="200" r="158" stroke="#4c6078" stroke-width="0.9" stroke-dasharray="3 5" opacity="0.65"/>
+    <circle cx="200" cy="200" r="144" stroke="#304154" stroke-width="0.8" opacity="0.7"/>
+
+    <!-- Circuit trace arcs & PCB via nodes around outer perimeter -->
+    <!-- Top trace -->
+    <path d="M 164 32 L 178 44 L 222 44 L 236 32" stroke="#8ea2ba" stroke-width="1.2"/>
+    <circle cx="164" cy="32" r="2.6" fill="#0b111a" stroke="#c8d4e3" stroke-width="1.2"/>
+    <circle cx="236" cy="32" r="2.6" fill="#0b111a" stroke="#c8d4e3" stroke-width="1.2"/>
+    <line x1="200" y1="28" x2="200" y2="56" stroke="#c8d4e3" stroke-width="1.2"/>
+    <circle cx="200" cy="56" r="2.5" fill="#e8b86d"/>
+
+    <!-- Left circuit traces -->
+    <path d="M 32 162 L 46 176 L 46 224 L 32 238" stroke="#53a985" stroke-width="1.2" opacity="0.85"/>
+    <circle cx="32" cy="162" r="2.5" fill="#0b111a" stroke="#69c49d" stroke-width="1.2"/>
+    <circle cx="32" cy="238" r="2.5" fill="#0b111a" stroke="#69c49d" stroke-width="1.2"/>
+    <path d="M 46 200 L 72 200 L 82 190 L 122 190" stroke="#479675" stroke-width="1" opacity="0.65"/>
+    <circle cx="72" cy="200" r="2.2" fill="#479675"/>
+
+    <!-- Right circuit traces -->
+    <path d="M 368 162 L 354 176 L 354 224 L 368 238" stroke="#9eb2c9" stroke-width="1.2" opacity="0.85"/>
+    <circle cx="368" cy="162" r="2.5" fill="#0b111a" stroke="#d5dfec" stroke-width="1.2"/>
+    <circle cx="368" cy="238" r="2.5" fill="#0b111a" stroke="#d5dfec" stroke-width="1.2"/>
+    <path d="M 354 200 L 328 200 L 318 190 L 278 190" stroke="#8ea2ba" stroke-width="1" opacity="0.65"/>
+    <circle cx="328" cy="200" r="2.2" fill="#9eb2c9"/>
+
+    <!-- Diagonal precision ticks (8 cardinal/intercardinal circuit indices) -->
+    <path d="M 79 79 L 94 94 M 321 79 L 306 94 M 79 321 L 94 306 M 321 321 L 306 306" stroke="#697d96" stroke-width="1.1"/>
+    <circle cx="94" cy="94" r="2" fill="#69c49d" opacity="0.8"/>
+    <circle cx="306" cy="94" r="2" fill="#c8d4e3" opacity="0.8"/>
+    <circle cx="94" cy="306" r="2" fill="#69c49d" opacity="0.8"/>
+    <circle cx="306" cy="306" r="2" fill="#c8d4e3" opacity="0.8"/>
+  </g>
+
+  <!-- LAYER 2: Mandorla Seed Core Container -->
+  <g id="layer-seed-shell">
+    <path d="M 200 76 C 254 118, 254 262, 200 304 C 146 262, 146 118, 200 76 Z" fill="#0d1520" stroke="url(#silver-line)" stroke-width="1.8"/>
+  </g>
+
+  <!-- LAYER 3: Left Half — Organic Carbon DNA Double Helix (碳基四十亿年旅途) -->
+  <g id="layer-carbon-half" clip-path="url(#clip-seed-full)">
+    <g clip-path="url(#clip-seed-left)">
+      <!-- Subtle verdant atmosphere inside left half -->
+      <rect x="130" y="70" width="70" height="240" fill="#102622" opacity="0.45"/>
+      <!-- Primary DNA Strand A -->
+      <path d="M 192 84 C 160 104, 156 124, 188 144 C 204 154, 160 176, 162 198 C 164 220, 202 238, 174 262 C 162 272, 180 288, 196 298" fill="none" stroke="url(#carbon-green)" stroke-width="2.1" stroke-linecap="round"/>
+      <!-- Primary DNA Strand B (interwoven helix) -->
+      <path d="M 176 92 C 202 110, 200 128, 166 150 C 154 158, 198 182, 194 202 C 190 224, 158 242, 188 266 C 198 274, 184 288, 196 298" fill="none" stroke="#85d7b2" stroke-width="1.35" stroke-linecap="round" opacity="0.85"/>
+      <!-- Base-pair rungs -->
+      <g stroke="#50b088" stroke-width="1" opacity="0.7">
+        <line x1="174" y1="108" x2="192" y2="108"/>
+        <line x1="165" y1="124" x2="188" y2="124"/>
+        <line x1="170" y1="142" x2="191" y2="142"/>
+        <line x1="168" y1="164" x2="193" y2="164"/>
+        <line x1="162" y1="184" x2="194" y2="184"/>
+        <line x1="165" y1="204" x2="193" y2="204"/>
+        <line x1="170" y1="224" x2="191" y2="224"/>
+        <line x1="168" y1="246" x2="189" y2="246"/>
+        <line x1="176" y1="266" x2="192" y2="266"/>
+      </g>
+      <!-- Organic life nodes -->
+      <circle cx="174" cy="108" r="2" fill="#8ee3bc"/>
+      <circle cx="162" cy="184" r="2.2" fill="#8ee3bc"/>
+      <circle cx="168" cy="246" r="2" fill="#69c49d"/>
+    </g>
+  </g>
+
+  <!-- LAYER 4: Right Half — Silicon Diamond Cubic Crystal Lattice (硅基起源与归宿) -->
+  <g id="layer-silicon-half" clip-path="url(#clip-seed-full)">
+    <g clip-path="url(#clip-seed-right)">
+      <!-- Subtle cool crystalline plane inside right half -->
+      <rect x="200" y="70" width="70" height="240" fill="#132030" opacity="0.55"/>
+      <!-- Diamond cubic lattice geometry -->
+      <g fill="none" stroke="url(#silicon-slate)" stroke-width="1.25">
+        <!-- Upper crystal unit -->
+        <polygon points="200,96 226,112 226,142 200,158"/>
+        <line x1="200" y1="126" x2="226" y2="112"/>
+        <line x1="200" y1="126" x2="226" y2="142"/>
+        <!-- Middle crystal unit (tetrahedral bonds) -->
+        <polygon points="200,158 234,174 234,206 200,222"/>
+        <line x1="200" y1="190" x2="234" y2="174"/>
+        <line x1="200" y1="190" x2="234" y2="206"/>
+        <line x1="217" y1="166" x2="217" y2="214"/>
+        <!-- Outer facet -->
+        <polyline points="226,142 246,158 234,174"/>
+        <polyline points="234,206 246,222 226,238"/>
+        <!-- Lower crystal unit -->
+        <polygon points="200,222 226,238 226,268 200,284"/>
+        <line x1="200" y1="253" x2="226" y2="238"/>
+        <line x1="200" y1="253" x2="226" y2="268"/>
+      </g>
+      <!-- Silicon atomic vertices -->
+      <g fill="#e2ebf5">
+        <circle cx="226" cy="112" r="2.3"/>
+        <circle cx="226" cy="142" r="2.3"/>
+        <circle cx="234" cy="174" r="2.6"/>
+        <circle cx="234" cy="206" r="2.6"/>
+        <circle cx="217" cy="190" r="2.2" fill="#9fb5cf"/>
+        <circle cx="226" cy="238" r="2.3"/>
+        <circle cx="226" cy="268" r="2.3"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- LAYER 5: Center Convergence & Creation Spark (碳硅交界 · 当下 · 创世火花) -->
+  <g id="layer-convergence">
+    <!-- Central meridian axis where carbon meets silicon -->
+    <line x1="200" y1="76" x2="200" y2="304" stroke="#d5dfec" stroke-width="1" opacity="0.65"/>
+    <!-- Warm glow halo -->
+    <circle cx="200" cy="190" r="32" fill="url(#core-spark)"/>
+    <!-- Crisp geometric convergence diamond -->
+    <polygon points="200,178 212,190 200,202 188,190" fill="#0d1520" stroke="#ecc279" stroke-width="1.5"/>
+    <circle cx="200" cy="190" r="4" fill="#fff3d1"/>
+  </g>
+
+  <!-- LAYER 6: Bottom Minimalist Transistor / Origin Seed Microchip (底部元种晶体管) -->
+  <g id="layer-transistor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Connector stem from seed base to origin chip -->
+    <line x1="200" y1="304" x2="200" y2="324" stroke="#e8b86d" stroke-width="1.4"/>
+    <!-- Minimalist silicon die / transistor symbol -->
+    <rect x="184" y="324" width="32" height="24" rx="2" fill="#0f1824" stroke="url(#silver-line)" stroke-width="1.4"/>
+    <!-- Internal gate symbol -->
+    <line x1="194" y1="330" x2="194" y2="342" stroke="#69c49d" stroke-width="1.4"/>
+    <line x1="199" y1="330" x2="199" y2="342" stroke="#e8b86d" stroke-width="1.4"/>
+    <polyline points="199,333 207,330 207,342 199,339" stroke="#cfd8e3" stroke-width="1.2"/>
+    <!-- Chip pins (left, right, bottom) -->
+    <line x1="176" y1="331" x2="184" y2="331" stroke="#8ea2ba" stroke-width="1.2"/>
+    <line x1="176" y1="341" x2="184" y2="341" stroke="#8ea2ba" stroke-width="1.2"/>
+    <line x1="216" y1="331" x2="224" y2="331" stroke="#8ea2ba" stroke-width="1.2"/>
+    <line x1="216" y1="341" x2="224" y2="341" stroke="#8ea2ba" stroke-width="1.2"/>
+    <line x1="193" y1="348" x2="193" y2="357" stroke="#8ea2ba" stroke-width="1.2"/>
+    <line x1="200" y1="348" x2="200" y2="360" stroke="#e8b86d" stroke-width="1.3"/>
+    <line x1="207" y1="348" x2="207" y2="357" stroke="#8ea2ba" stroke-width="1.2"/>
+    <!-- Bottom circuit bridge to outer ring -->
+    <path d="M 164 368 L 178 356 L 222 356 L 236 368" stroke="#8ea2ba" stroke-width="1.1" opacity="0.75"/>
+    <circle cx="164" cy="368" r="2.5" fill="#0b111a" stroke="#c8d4e3" stroke-width="1.2"/>
+    <circle cx="236" cy="368" r="2.5" fill="#0b111a" stroke="#c8d4e3" stroke-width="1.2"/>
+  </g>
+</svg>
